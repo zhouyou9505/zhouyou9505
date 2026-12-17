@@ -42,3 +42,19 @@ A senior engineer with 10+ years of experience in high-concurrency backend syste
 📫 **Connect:** Active in AI Infra developer communities.
 
 *Optimizing infrastructure so that intelligence can scale freely.*
+
+---
+
+## Learning Principles
+
+> Distilled from Dan Koe's *"I'm 30. If you feel lost in your 20s, read this"* — my operating system for learning and building.
+
+- **Build first, learn second.** Pick something to build → start → get stuck → learn only what unblocks the current step. Never "finish the course before creating."
+- **Meta-skill over any skill.** What matters is not which skill I learn, but how fast I can learn any skill and ship something valuable with it. Stagnation is entropy.
+- **Commit to a project.** Exploration and commitment happen together when you build your own thing. The cure for feeling lost is a project, not another tutorial.
+- **Calibrate difficulty via flow.** Anxious → shrink the goal. Bored → raise the challenge. Rest is purposeful recovery, not drifting.
+- **Be a builder: differentiation × integration.** Make something only I can make, and put it in front of the people who need it. Skills alone make a better cog or a more talented hermit.
+- **Close the value loop.** Business = who knows you (content) + why they choose you (brand) + what you make for them (product). Attention, marketing, sales, and branding are the replacement-proof skills.
+- **Play the infinite game.** The "right thing" is discovered by choosing wrong, repeatedly. A job can be one move in the game — never the whole game.
+
+*Stop asking what to learn — build something, learn when stuck, ship it to people, pivot when wrong, and keep going until you can't stop.*
